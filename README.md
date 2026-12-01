@@ -18,14 +18,12 @@ Building practical software across **AI systems**, **workflow automation**, **bu
 
 ### Featured Projects
 
-| Project | Domain | Core Engineering | Repository |
-|---|---|---|---|
-| **DocIntel** | AI / RAG | Hybrid BM25 + TF-IDF cosine retrieval, RRF ranking, PDF/Markdown ingestion, inline passage citations, risk extraction | [docintel-rag](https://github.com/ateoim/docintel-rag) |
-| **PulseAU** | Data Analytics | Australian tech compensation percentiles (AUD / 12% Super), skills demand velocity, city COL comparison, skills-gap analyser | [au-tech-market-intel](https://github.com/ateoim/au-tech-market-intel) |
-| **FlowForge** | Automation | Interactive DAG canvas, Kahn's topological sort, cycle detection, conditional routing, retry & dead-letter handling | [flowforge-ai-studio](https://github.com/ateoim/flowforge-ai-studio) |
-| **Meridian BI** | Business Intelligence | In-browser SQLite (WASM) star schema, SQL-backed SaaS KPIs (MRR, ARR, NRR, CAC), cohort retention heatmap, live SQL workbench | [meridian-bi-platform](https://github.com/ateoim/meridian-bi-platform) |
-| **Portfolio** | Web Engineering | Editorial developer portfolio with interactive architecture case studies and role-alignment matrix | [tom-nunan-portfolio](https://github.com/ateoim/tom-nunan-portfolio) |
-| **Autogate** | Full-Stack | Full-stack TypeScript application with React, Express, Radix UI, Zod validation, and Recharts | [Autogate](https://github.com/ateoim/Autogate) |
+| Project | What to try | Links |
+|---|---|---|
+| **DocIntel** · AI retrieval | Ask a question across sample documents, then follow a citation to the highlighted passage. | [Demo](https://ateoim.github.io/docintel-rag/) · [Source](https://github.com/ateoim/docintel-rag) |
+| **FlowForge** · Automation | Run a support triage workflow and follow its branch decisions, retries, and failures. | [Demo](https://ateoim.github.io/flowforge-ai-studio/) · [Source](https://github.com/ateoim/flowforge-ai-studio) |
+| **Meridian BI** · Analytics | Drill into SaaS metrics and query the same seeded SQLite database in your browser. | [Demo](https://ateoim.github.io/meridian-bi-platform/) · [Source](https://github.com/ateoim/meridian-bi-platform) |
+| **EvalGate** · LLM quality | Compare baseline and candidate output, inspect a failed assertion, and review the gate verdict. | [Demo](https://tom-evalgate-demo.netlify.app/) |
 
 ---
 
