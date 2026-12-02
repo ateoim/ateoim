@@ -1,6 +1,7 @@
 # Tom Nunan
 
-**Technology implementation and automation | Power BI and business analysis**  
+**Technology implementation and automation | Power BI and business analysis**
+
 Building practical software across **AI systems**, **workflow automation**, **business & data analytics**, and **full-stack TypeScript engineering**.
 
 [Portfolio Website](https://ateoim.github.io/tom-nunan-portfolio/) · [LinkedIn](https://www.linkedin.com/in/tom-nunan-b44057154/) · [GitHub](https://github.com/ateoim) · Melbourne, Australia
