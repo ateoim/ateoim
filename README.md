@@ -3,7 +3,7 @@
 **Information Technology Graduate (RMIT University, Melbourne)**  
 Building practical software across **AI systems**, **workflow automation**, **business & data analytics**, and **full-stack TypeScript engineering**.
 
-[Portfolio Website](https://ateoim.github.io/tom-nunan-portfolio/) · [GitHub](https://github.com/ateoim) · Melbourne, Australia
+[Portfolio Website](https://ateoim.github.io/tom-nunan-portfolio/) · [LinkedIn](https://www.linkedin.com/in/tom-nunan-b44057154/) · [GitHub](https://github.com/ateoim) · Melbourne, Australia
 
 ---
 
