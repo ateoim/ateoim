@@ -1,6 +1,6 @@
 # Tom Nunan
 
-**Information Technology Graduate (RMIT University, Melbourne)**  
+**Technology implementation and automation | Power BI and business analysis**  
 Building practical software across **AI systems**, **workflow automation**, **business & data analytics**, and **full-stack TypeScript engineering**.
 
 [Portfolio Website](https://ateoim.github.io/tom-nunan-portfolio/) · [LinkedIn](https://www.linkedin.com/in/tom-nunan-b44057154/) · [GitHub](https://github.com/ateoim) · Melbourne, Australia
@@ -20,9 +20,9 @@ Building practical software across **AI systems**, **workflow automation**, **bu
 
 | Project | What to try | Links |
 |---|---|---|
-| **DocIntel** · AI retrieval | Ask a question across sample documents, then follow a citation to the highlighted passage. | [Demo](https://ateoim.github.io/docintel-rag/) · [Source](https://github.com/ateoim/docintel-rag) |
-| **FlowForge** · Automation | Run a support triage workflow and follow its branch decisions, retries, and failures. | [Demo](https://ateoim.github.io/flowforge-ai-studio/) · [Source](https://github.com/ateoim/flowforge-ai-studio) |
-| **Meridian BI** · Analytics | Drill into SaaS metrics and query the same seeded SQLite database in your browser. | [Demo](https://ateoim.github.io/meridian-bi-platform/) · [Source](https://github.com/ateoim/meridian-bi-platform) |
+| **DocIntel** · AI retrieval | Ask a question across sample documents, then follow a citation to the highlighted passage. | [Demo](https://ateoim.github.io/docintel-rag/) · [Source](https://github.com/ateoim/docintel-rag) · [Case study](https://github.com/ateoim/docintel-rag/blob/main/docs/case-study.md) |
+| **FlowForge** · Automation | Run a support triage workflow and follow its branch decisions, retries, and failures. | [Demo](https://ateoim.github.io/flowforge-ai-studio/) · [Source](https://github.com/ateoim/flowforge-ai-studio) · [Case study](https://github.com/ateoim/flowforge-ai-studio/blob/main/docs/case-study.md) |
+| **Meridian BI** · Analytics | Drill into SaaS metrics and query the same seeded SQLite database in your browser. | [Demo](https://ateoim.github.io/meridian-bi-platform/) · [Source](https://github.com/ateoim/meridian-bi-platform) · [Case study](https://github.com/ateoim/meridian-bi-platform/blob/main/docs/case-study.md) |
 | **EvalGate** · LLM quality | Compare baseline and candidate output, inspect a failed assertion, and review the gate verdict. | [Demo](https://tom-evalgate-demo.netlify.app/) |
 
 ---
